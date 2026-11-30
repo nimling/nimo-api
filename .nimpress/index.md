@@ -1,12 +1,9 @@
 ---
-layout: doc
 title: Nimo
 description: The OpenAPI toolkit that turns one specification into a bundled spec, documentation, gateway configuration and ready made client collections.
 tags: nimo, openapi, postman, hurl, nginx, specification
 lastUpdated: true
 ---
-
-# Nimo
 
 Nimo is the OpenAPI toolkit behind the API references in the Nimtech and Samna stack. Its CLI binary `nimo` reads a specification from disk and writes files to disk; nothing talks to a running API. The same release ships the binary and a GitHub Action, so a pipeline and a terminal run the same version.
 
